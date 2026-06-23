@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link href="../vendor/twbs/bootstrap/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+<div class="container py-5">
+    <h2 class="mb-4">Projektverlauf</h2>
+    <div id="timeline"></div>
+</div>
+<script src="../vendor/components/jquery/jquery.min.js"></script>
+<script src="../vendor/twbs/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+<script src="../dist/bs-timeline.min.js"></script>
+<script>
+    $(function () {
+        const timelineItems = [
+            {
+                date: '2018',
+                title: 'Idee',
+                content: 'Erste Skizzen, Anforderungen und grobe Richtung werden gesammelt.',
+                type: 'secondary',
+                badge: 'Start'
+            },
+            {
+                date: '2019',
+                title: 'Konzept',
+                content: 'Struktur, Zielgruppen und erste Abläufe werden ausgearbeitet.',
+                type: 'info',
+                badge: 'Planung'
+            },
+            {
+                date: '2020',
+                title: 'Prototyp',
+                content: 'Ein erster klickbarer Prototyp entsteht und wird intern getestet.',
+                type: 'primary',
+                badge: 'MVP'
+            },
+            {
+                date: '2020',
+                title: 'Feedbackrunde',
+                content: 'Rückmeldungen aus Tests werden gesammelt und priorisiert.',
+                type: 'danger',
+                badge: 'Review'
+            },
+            {
+                date: '2021',
+                title: 'Entwicklung',
+                content: 'Die wichtigsten Funktionen werden produktionsnah umgesetzt.',
+                type: 'warning',
+                badge: 'Dev'
+            },
+            {
+                date: '2022',
+                title: 'Pilotphase',
+                content: 'Ausgewählte Nutzer testen das System unter realen Bedingungen.',
+                type: 'success',
+                badge: 'Pilot'
+            },
+            {
+                date: '2022',
+                title: 'Optimierung',
+                content: 'Performance, Bedienbarkeit und Inhalte werden deutlich verbessert.',
+                type: 'success',
+                badge: 'Update'
+            },
+            {
+                date: '2023',
+                title: 'Launch',
+                content: 'Die Lösung geht offiziell live und wird für alle Nutzer freigegeben.',
+                type: 'danger',
+                badge: 'Live'
+            },
+            {
+                date: '2024',
+                title: 'Ausbau',
+                content: 'Neue Module, Automatisierungen und Integrationen werden ergänzt.',
+                type: 'dark',
+                badge: 'Growth'
+            },
+            {
+                date: '2025',
+                title: 'Skalierung',
+                content: 'Prozesse werden vereinheitlicht und für größere Nutzung vorbereitet.',
+                type: 'primary',
+                badge: 'Scale'
+            },
+            {
+                date: '2026',
+                title: 'Nächste Version',
+                content: 'Die Timeline wird modernisiert, responsiv verbessert und flexibler gemacht.',
+                type: 'info',
+                badge: 'Next'
+            }
+        ];
+        // Aufruf:
+        $('#timeline').bsTimeline({
+            view: 'timeline',
+            items: timelineItems
+        });
+    });
+</script>
+</body>
+</html>
